@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Room Tone — Creative Practice with AI</title>
+<script src="theme.js"></script>
+<script src="copy.js" defer></script>
+<link rel="stylesheet" href="styles.css">
+<header class="masthead masthead--project">
+<a class="home" href="index.html" aria-label="Portfolio home" title="Portfolio home">▦</a>
+<nav class="project-nav" aria-label="Projects"><a class="project-thumb" href="essay.html" aria-label="A01: Text" title="A01: Text"><span class="project-thumb-text" aria-hidden="true">Text</span></a><a class="project-thumb" href="code.html" aria-label="A02: Code" title="A02: Code" aria-current="page"><img src="../assignments/02-code/cover.jpg" alt=""></a><a class="project-thumb" href="image.html" aria-label="A03: Image" title="A03: Image"><img src="../assignments/03-image/the-missing-print.png" alt=""></a><a class="project-thumb" href="video.html" aria-label="A04: Video" title="A04: Video"><img src="../assignments/04-video/poster.jpg" alt=""></a><a class="project-thumb" href="world.html" aria-label="A05: World" title="A05: World"><img src="../assignments/05-world/cover.jpg" alt=""></a><a class="project-thumb" href="final.html" aria-label="Final" title="Final"><img src="../assignments/06-final/exhibition-still.jpg" alt=""></a></nav>
+<div class="tools"><button type="button" id="about" title="About this template" aria-label="About this template" aria-haspopup="dialog" aria-controls="guide">ⓘ</button><button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div>
+</header>
+<main>
+<section class="hero"><div class="kicker">A02: Code</div><h1>Room Tone</h1><p class="summary">A spectral gate you can see, hear, adjust, and export.</p></section>
+<div class="detail">
+<div><figure class="art"><img src="../assignments/02-code/cover.jpg" alt="A blue and amber spectrogram above a filtered waveform."></figure><a class="launch" href="../assignments/02-code/index.html">Open the sound study<span aria-hidden="true">↗</span></a>
+<section class="downloads" aria-labelledby="downloads-title"><h2 id="downloads-title">Downloads</h2><ul><li><a class="download" href="deliverables/dda500-simstudent-a02.zip" download>Deliverables ZIP</a></li><li><a class="download" href="../assignments/02-code/source.zip" download>Source ZIP</a></li></ul></section>
+<section class="process"><div class="copy-heading">
+<h2>Process</h2>
+<button class="copy-button" type="button" aria-label="Copy process as Markdown" title="Copy process as Markdown" hidden>⧉</button>
+<textarea class="copy-source" readonly hidden>## Simulated student
+
+The prototype counted what a scoring rule would keep. Make the tradeoff audible. Put a quiet chirp inside a synthetic room tone and let me hear what the filter preserves.
+
+## AI collaborator
+
+Codex generated the field sound and wrote a short-time Fourier transform with Hann windows and 50% overlap. The amber bins pass the gate, and the blue bins are removed. Inverse transformation and overlap-add reconstruct the filtered signal. Preview buttons compare original and filtered audio. The WAV export contains the filtered six-second signal at the displayed cutoff.
+
+## Submission status
+
+The local project and source ZIP are complete. The classroom brief requests GitHub repository and GitHub Pages links. Neither was created for this untracked simulation.
+</textarea>
+<span class="copy-status" role="status"></span>
+</div><h3>Simulated student</h3>
+<p>The prototype counted what a scoring rule would keep. Make the tradeoff audible. Put a quiet chirp inside a synthetic room tone and let me hear what the filter preserves.</p>
+<h3>AI collaborator</h3>
+<p>Codex generated the field sound and wrote a short-time Fourier transform with Hann windows and 50% overlap. The amber bins pass the gate, and the blue bins are removed. Inverse transformation and overlap-add reconstruct the filtered signal. Preview buttons compare original and filtered audio. The WAV export contains the filtered six-second signal at the displayed cutoff.</p>
+<h3>Submission status</h3>
+<p>The local project and source ZIP are complete. The classroom brief requests GitHub repository and GitHub Pages links. Neither was created for this untracked simulation.</p></section></div>
+<aside class="brief" aria-label="Assignment brief"><div class="copy-heading">
+<h2>Assignment brief</h2>
+<button class="copy-button" type="button" aria-label="Copy assignment brief as Markdown" title="Copy assignment brief as Markdown" hidden>⧉</button>
+<textarea class="copy-source" readonly hidden># Code / Agent Workflows
+
+Pick a theme or idea and create a GitHub project. See how far you can develop it with the help of coding agents. Publish it to GitHub Pages.
+
+**Deliverables:** A link to the repository and a link to the deployed project.
+</textarea>
+<span class="copy-status" role="status"></span>
+</div><p>Pick a theme or idea and create a GitHub project. See how far you can develop it with the help of coding agents. Publish it to GitHub Pages.</p>
+<p><strong>Deliverables:</strong> A link to the repository and a link to the deployed project.</p></aside>
+</div>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+<header class="guide-header">
+<h2 id="guide-title">About this template</h2>
+<form method="dialog"><button autofocus aria-label="Close" title="Close">×</button></form>
+</header>
+<div class="guide-body">
+<p>This is a worked example for Creative Practice with AI. Codex played both the student and the AI collaborator. Use the six pages to plan how to show your own semester work.</p>
+<h3>Work with an agent</h3><p>Give the agent your template copy, assignment checklist, archive location and links to your own Miro frames. You can start with this prompt.</p>
+<blockquote>Inventory my work first. For each assignment and the final, list the evidence, a proposed public artifact, credits, and any missing or inaccessible files. Wait for my review before building. Use only my approved material. Ask me for missing reflections. Build and test one page per assignment and one for the final, then tell me what still needs my attention.</blockquote>
+<h3>Build it by hand</h3>
+<ol><li>Copy the template repository. The gallery download contains the assignment deliverables. The page builder lives separately in <code>portfolio/build.py</code>.</li>
+<li>Compare your syllabus and your own Miro review frames with your files. In private notes, list each assignment, its original file, credits, and anything missing.</li>
+<li>Replace the examples in <code>assignments/</code> with your approved work. Keep each brief in <code>BRIEF.md</code> and write your decisions and AI contributions in <code>PROCESS.md</code>. Keep a separate folder for the final.</li>
+<li>Update the titles, covers, alt text and file links in <code>portfolio/build.py</code>. From the project root, run <code>python3 portfolio/build.py</code> and open <code>portfolio/index.html</code>. Check the cards, demos and downloads on desktop and phone.</li></ol>
+<p>The builder includes the contents of each numbered folder in its ZIP. Keep private files, classmates’ work and raw archives outside those folders. Retain source credits for any Médiathèque placeholders you reuse.</p>
+</div>
+</dialog>
+</html>

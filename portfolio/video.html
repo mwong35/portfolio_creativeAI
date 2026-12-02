@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Shape of a Delay — Creative Practice with AI</title>
+<script src="theme.js"></script>
+<script src="copy.js" defer></script>
+<link rel="stylesheet" href="styles.css">
+<header class="masthead masthead--project">
+<a class="home" href="index.html" aria-label="Portfolio home" title="Portfolio home">▦</a>
+<nav class="project-nav" aria-label="Projects"><a class="project-thumb" href="essay.html" aria-label="A01: Text" title="A01: Text"><span class="project-thumb-text" aria-hidden="true">Text</span></a><a class="project-thumb" href="code.html" aria-label="A02: Code" title="A02: Code"><img src="../assignments/02-code/cover.jpg" alt=""></a><a class="project-thumb" href="image.html" aria-label="A03: Image" title="A03: Image"><img src="../assignments/03-image/the-missing-print.png" alt=""></a><a class="project-thumb" href="video.html" aria-label="A04: Video" title="A04: Video" aria-current="page"><img src="../assignments/04-video/poster.jpg" alt=""></a><a class="project-thumb" href="world.html" aria-label="A05: World" title="A05: World"><img src="../assignments/05-world/cover.jpg" alt=""></a><a class="project-thumb" href="final.html" aria-label="Final" title="Final"><img src="../assignments/06-final/exhibition-still.jpg" alt=""></a></nav>
+<div class="tools"><button type="button" id="about" title="About this template" aria-label="About this template" aria-haspopup="dialog" aria-controls="guide">ⓘ</button><button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div>
+</header>
+<main>
+<section class="hero"><div class="kicker">A04: Video</div><h1>The Shape of a Delay</h1><p class="summary">A short procedural film about what a corrected copy leaves behind.</p></section>
+<div class="detail">
+<div><figure class="art"><video controls playsinline preload="metadata" poster="../assignments/04-video/poster.jpg" aria-label="The Shape of a Delay"><source src="../assignments/04-video/the-shape-of-a-delay.mp4" type="video/mp4"></video></figure>
+<section class="downloads" aria-labelledby="downloads-title"><h2 id="downloads-title">Downloads</h2><ul><li><a class="download" href="deliverables/dda500-simstudent-a04.zip" download>Deliverables ZIP</a></li><li><a class="download" href="../assignments/04-video/the-shape-of-a-delay.mp4" download>Film MP4</a></li><li><a class="download" href="../assignments/04-video/render.py" download>Rendering source</a></li></ul></section>
+<section class="process"><div class="copy-heading">
+<h2>Process</h2>
+<button class="copy-button" type="button" aria-label="Copy process as Markdown" title="Copy process as Markdown" hidden>⧉</button>
+<textarea class="copy-source" readonly hidden>## Simulated student
+
+Make a film about two copies of a timed event. Give a late knock a visible physical consequence. In the last scene, let the corrected copy and the copy that preserved the pause coexist.
+
+## AI collaborator
+
+Codex authored the timed captions, camera, folded ribbon surface, and stereo soundtrack. Each frame projects animated 3D vertices into an image and depth-sorts the ribbon faces. The late knock breaks the audio interval. The corrected ribbon smooths the local bend while the original keeps it. Python and Pillow render the pictures, and FFmpeg encodes the 44-second film. No external footage, generated video model, or paid tool was used.
+
+## Timeline
+
+- 00:00 — Introduce the measuring instrument.
+- 00:09 — A repeating fold establishes the clock.
+- 00:18 — A late knock distorts the shape.
+- 00:28 — The corrected copy separates from the original.
+- 00:37 — The archive retains both.
+
+## Reproduce
+
+Install Pillow and FFmpeg. Run `python3 render.py` from this folder. On systems without macOS system fonts, set `FILM_FONT_REGULAR`, `FILM_FONT_BOLD`, and `FILM_FONT_MONO` to matching local font files.
+</textarea>
+<span class="copy-status" role="status"></span>
+</div><h3>Simulated student</h3>
+<p>Make a film about two copies of a timed event. Give a late knock a visible physical consequence. In the last scene, let the corrected copy and the copy that preserved the pause coexist.</p>
+<h3>AI collaborator</h3>
+<p>Codex authored the timed captions, camera, folded ribbon surface, and stereo soundtrack. Each frame projects animated 3D vertices into an image and depth-sorts the ribbon faces. The late knock breaks the audio interval. The corrected ribbon smooths the local bend while the original keeps it. Python and Pillow render the pictures, and FFmpeg encodes the 44-second film. No external footage, generated video model, or paid tool was used.</p>
+<h3>Timeline</h3>
+<ul><li>00:00 — Introduce the measuring instrument.</li><li>00:09 — A repeating fold establishes the clock.</li><li>00:18 — A late knock distorts the shape.</li><li>00:28 — The corrected copy separates from the original.</li><li>00:37 — The archive retains both.</li></ul>
+<h3>Reproduce</h3>
+<p>Install Pillow and FFmpeg. Run <code>python3 render.py</code> from this folder. On systems without macOS system fonts, set <code>FILM_FONT_REGULAR</code>, <code>FILM_FONT_BOLD</code>, and <code>FILM_FONT_MONO</code> to matching local font files.</p></section></div>
+<aside class="brief" aria-label="Assignment brief"><div class="copy-heading">
+<h2>Assignment brief</h2>
+<button class="copy-button" type="button" aria-label="Copy assignment brief as Markdown" title="Copy assignment brief as Markdown" hidden>⧉</button>
+<textarea class="copy-source" readonly hidden># Video / Express an Idea
+
+Use a video-generation framework of your choice to create a brief video expressing an idea. If you need a starting point, make an explainer about a viewpoint, an existing personal project, or a project proposal.
+
+The length is up to you. Aim for **more than 30 seconds** and incur **no costs**. The November 2 email extended the due date to **Wednesday, November 11, 2026**.
+
+**Simulation direction:** Generate the finished video from code. Image generation may be used for storyboarding.
+
+Course source: November 2 assignment email.
+</textarea>
+<span class="copy-status" role="status"></span>
+</div><p>Use a video-generation framework of your choice to create a brief video expressing an idea. If you need a starting point, make an explainer about a viewpoint, an existing personal project, or a project proposal.</p>
+<p>The length is up to you. Aim for <strong>more than 30 seconds</strong> and incur <strong>no costs</strong>. The November 2 email extended the due date to <strong>Wednesday, November 11, 2026</strong>.</p>
+<p><strong>Simulation direction:</strong> Generate the finished video from code. Image generation may be used for storyboarding.</p>
+<p>Course source: November 2 assignment email.</p></aside>
+</div>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+<header class="guide-header">
+<h2 id="guide-title">About this template</h2>
+<form method="dialog"><button autofocus aria-label="Close" title="Close">×</button></form>
+</header>
+<div class="guide-body">
+<p>This is a worked example for Creative Practice with AI. Codex played both the student and the AI collaborator. Use the six pages to plan how to show your own semester work.</p>
+<h3>Work with an agent</h3><p>Give the agent your template copy, assignment checklist, archive location and links to your own Miro frames. You can start with this prompt.</p>
+<blockquote>Inventory my work first. For each assignment and the final, list the evidence, a proposed public artifact, credits, and any missing or inaccessible files. Wait for my review before building. Use only my approved material. Ask me for missing reflections. Build and test one page per assignment and one for the final, then tell me what still needs my attention.</blockquote>
+<h3>Build it by hand</h3>
+<ol><li>Copy the template repository. The gallery download contains the assignment deliverables. The page builder lives separately in <code>portfolio/build.py</code>.</li>
+<li>Compare your syllabus and your own Miro review frames with your files. In private notes, list each assignment, its original file, credits, and anything missing.</li>
+<li>Replace the examples in <code>assignments/</code> with your approved work. Keep each brief in <code>BRIEF.md</code> and write your decisions and AI contributions in <code>PROCESS.md</code>. Keep a separate folder for the final.</li>
+<li>Update the titles, covers, alt text and file links in <code>portfolio/build.py</code>. From the project root, run <code>python3 portfolio/build.py</code> and open <code>portfolio/index.html</code>. Check the cards, demos and downloads on desktop and phone.</li></ol>
+<p>The builder includes the contents of each numbered folder in its ZIP. Keep private files, classmates’ work and raw archives outside those folders. Retain source credits for any Médiathèque placeholders you reuse.</p>
+</div>
+</dialog>
+</html>

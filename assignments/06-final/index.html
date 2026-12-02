@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Index of Small Sounds</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui;background:#17191b;color:#f0eeea;--muted:#b9c4ca;--line:#515b60;--sand:#d8c5a1;--quiet:#263239}*{box-sizing:border-box}body{max-width:82rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{border-bottom:1px solid var(--line);padding:0 0 1.25rem;margin:0 0 1.25rem}h1{font-size:clamp(3.05rem,7vw,7.5rem);line-height:.94;letter-spacing:-.067em;margin:.2em 0 .16em}p{margin:.55rem 0;max-width:66ch}.label{font:.84rem/1.5 ui-monospace,monospace;color:var(--sand);letter-spacing:.12em}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:minmax(0,2.35fr) minmax(14rem,1fr);gap:.9rem}.panel{border:1px solid var(--line);background:#1e2327;padding:clamp(.75rem,2vw,1.35rem)}h2{margin:0 0 .6rem;font-size:1.25rem}button{background:#293238;border:1px solid #68767d;color:inherit;font:inherit;cursor:pointer;padding:.52rem .7rem;min-height:42px}button:hover{background:#38474e}button:disabled{opacity:.5;cursor:default}button:focus-visible{outline:2px solid #eacb8b;outline-offset:2px}.buttons{display:flex;flex-wrap:wrap;gap:.45rem;margin:.8rem 0}.buttons button[aria-pressed=true],.main-action{background:var(--sand);color:#17191b;border-color:var(--sand)}.score{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:3px}th{font-size:.8rem;font-weight:500;color:var(--muted);text-align:center}th:first-child{text-align:left;width:5rem}td{padding:0;min-width:0}.cell{display:block;min-height:42px;width:100%;padding:0;background:#192228;border-color:#47545c;color:#a8b9bc;font:1.05rem ui-monospace,monospace}.cell[aria-pressed=true]{background:#536c76;color:#fff}.cell.pulse{outline:2px solid #d6bd95;outline-offset:-2px}.cell[aria-pressed=true].pulse{background:var(--sand);color:#222}#note{min-height:3.8rem;color:var(--sand)}#status{min-height:1.6rem}.rule{border-top:1px solid var(--line);margin-top:1.1rem;padding-top:.6rem}
+@media(max-width:830px){.grid{grid-template-columns:1fr}}@media(max-width:540px){th:first-child{width:3.2rem}.score{border-spacing:2px}.score th{font-size:.65rem}.cell{min-height:39px;font-size:.78rem}.panel{padding:.64rem}}
+</style>
+<header><div class="label">AN EDITABLE LISTENING SCORE</div><h1>Index of Small Sounds</h1><p>Follow a building from its roof at dawn to its stairwell at noon and its boiler room after dark. Each room keeps a different record of the same three sources. Edit what survives, then listen to the whole walk.</p></header>
+<main class="grid">
+<section class="panel" aria-label="Listening score">
+<h2>Listening route</h2>
+<div class="buttons" id="rooms" aria-label="Listening location"><button>Dawn · Roof</button><button>Noon · Stairwell</button><button>Night · Boiler room</button></div>
+<p id="location"></p><h3>Score</h3>
+<table class="score"><thead><tr id="steps"><th scope="col">Source</th></tr></thead><tbody id="score"></tbody></table>
+<div class="buttons" aria-label="Choose edition"><button id="edit" aria-pressed="true">My edition</button><button id="rule" aria-pressed="false">Loudness edition</button><button id="all" aria-pressed="false">All sounds</button></div>
+<p class="muted">Filled cells play. Hollow cells are omitted. Select a cell to edit your edition.</p>
+<div class="buttons"><button id="play" class="main-action">Play score</button><button id="stop" disabled>Stop</button><button id="save">Export my edition (WAV)</button></div>
+<div class="rule"><h3>Assemble the walk</h3><p class="muted">Carry your edits through all three rooms in order. Headphones bring out the changing distance and reflections.</p><div class="buttons"><button id="tour">Play entire walk</button><button id="mix">Export walk (WAV)</button></div></div><p id="status" aria-live="polite">Ready to play.</p>
+</section>
+<aside class="panel">
+<div class="label">FIELD LOG</div>
+<p id="note" aria-live="polite">The initial edition follows the station’s 56% loudness cutoff.</p>
+<div class="rule"><h2>Three listening positions</h2>
+<p><strong>Wire.</strong> A thin pitch arriving from across the roof.</p>
+<p><strong>Steps.</strong> Damp, close impulses on the stairs.</p>
+<p><strong>Vent.</strong> A low sustained breath behind the wall.</p></div>
+<p class="rule muted">Fictional sources and synthesized audio. The station uses a fixed cutoff. Your export reflects the choices in My edition.</p>
+</aside></main>
+<script src="score.js"></script>
+</html>

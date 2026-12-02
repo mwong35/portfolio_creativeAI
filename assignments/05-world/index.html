@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Village in Washes</title>
+<style>
+:root{color-scheme:dark;font:16px/1.45 system-ui;background:#24211f;color:#eee4d5}*{box-sizing:border-box}body{max-width:82rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{margin-bottom:1.15rem}h1{font-size:clamp(3rem,8vw,6.8rem);line-height:.9;letter-spacing:-.068em;margin:.22em 0}.label{font:.82rem ui-monospace,monospace;color:#dbbda5;letter-spacing:.08em}p{max-width:63ch;margin:.65em 0;color:#d5c8bc}.view{border:1px solid #554b45;position:relative;background:#e8dbc5 center/cover no-repeat url(cover.jpg)}canvas{display:block;width:100%;aspect-ratio:16/9;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.controls{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0}button{font:inherit;color:inherit;background:#332b28;border:1px solid #766358;cursor:pointer;min-height:42px;padding:.6rem .8rem}button[aria-pressed=true]{color:#18212b;background:#e5cf98;border-color:#dbbda5}button:focus-visible,canvas:focus-visible{outline:3px solid #dbbda5;outline-offset:3px}a{color:inherit}#status{min-height:2em}#notice{padding:.65rem 1rem;margin:0;max-width:none;color:#2c231f;background:#eee4d5}
+</style>
+<header><div class="label">THREE.JS / PROCEDURAL SPLAT VIGNETTE</div><h1>Village in Washes</h1><p>Call a paper moth from the garden to the archway or blue tower. Orbit the roofs, then switch to Fly and pass beneath the stone arch. Drag or use arrow keys to look. Fly with WASD, use Q/E to descend or climb, or tap the movement controls.</p></header>
+<main><div class="view" id="view"><p id="notice" hidden></p></div>
+<div class="controls" aria-label="Moth stops and camera">
+<button data-stop="0" aria-pressed="true">Garden</button><button data-stop="1" aria-pressed="false">Archway</button><button data-stop="2" aria-pressed="false">Blue tower</button>
+<button id="fly" aria-pressed="false">Fly</button><button id="reset">Reset view</button></div>
+<div id="pad" hidden><div class="controls"><button data-move="w">Forward</button><button data-move="s">Back</button><button data-move="a">Left</button><button data-move="d">Right</button><button data-move="e">Climb</button><button data-move="q">Descend</button></div></div>
+<p id="status" aria-live="polite">The moth is waiting above the garden.</p>
+<p>Inspired by Paul Klee’s <a href="https://www.metmuseum.org/art/collection/search/483158"><em>Hammamet with Its Mosque</em> (1914)</a>.</p></main>
+<script src="world.js"></script>
+</html>

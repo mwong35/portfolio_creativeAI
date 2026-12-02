@@ -1,0 +1,9 @@
+Keep the Override
+
+Vernor Vinge imagines a threshold beyond which ordinary human predictions stop working. I take that warning seriously even if intelligence never accelerates as abruptly as he expected. A system can exceed our ability to supervise it one institution at a time. My question is whether people can still change a decision once an automated system has made it seem inevitable.
+
+Imagine a city asking an AI to preserve its sound archive before a flood. The system keeps clear recordings and discards noisy ones. Among the rejects is a tape on which a speaker hesitates for ten seconds before naming the street she had to leave. To the system, the silence is empty; to a listener who knows the story, it is part of the testimony. The mistake becomes permanent if the discarded tape is erased. It becomes an argument if someone can hear it, see why it was rejected, and put it back.
+
+I would build three things into that archive: a way to appeal, time before irreversible action, and copies controlled by more than one institution. Those rules would be expensive. More tapes would need storage and more people would have to listen. I would accept those costs because the disagreements are evidence that the archive still belongs to people with different reasons for keeping things.
+
+Vinge also considers intelligence amplified through human and computer cooperation. That possibility matters to me more than a race to match a machine's speed. An assistant could search thousands of tapes and bring overlooked voices to a listener's attention. I would use that tool and still insist that the listener could leave a silence intact. In a post-human era, survival would mean holding on to enough authority to say that something matters before anyone can prove its value.

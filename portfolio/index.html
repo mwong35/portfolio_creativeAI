@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Creative Practice with AI — simulated student portfolio</title>
+<script src="theme.js"></script>
+
+<link rel="stylesheet" href="styles.css">
+<header class="masthead">
+<div class="intro"><h1>Creative Practice with AI</h1><span aria-hidden="true">•</span><p>simulated student portfolio</p></div>
+<div class="tools"><button type="button" id="about" title="About this template" aria-label="About this template" aria-haspopup="dialog" aria-controls="guide">ⓘ</button><button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div>
+</header>
+<main>
+<section id="works" class="grid" aria-label="Six assignments"><a class="card card--essay" href="essay.html"><div class="cover-type" aria-hidden="true">Keep the<br>Override</div><div class="card-body"><h2>A01: Text</h2></div></a>
+<a class="card card--code" href="code.html"><img src="../assignments/02-code/cover.jpg" alt="" loading="lazy"><div class="card-body"><h2>A02: Code</h2></div></a>
+<a class="card card--image" href="image.html"><img src="../assignments/03-image/the-missing-print.png" alt="" loading="lazy"><div class="card-body"><h2>A03: Image</h2></div></a>
+<a class="card card--video" href="video.html"><img src="../assignments/04-video/poster.jpg" alt="" loading="lazy"><div class="card-body"><h2>A04: Video</h2></div></a>
+<a class="card card--world" href="world.html"><img src="../assignments/05-world/cover.jpg" alt="" loading="lazy"><div class="card-body"><h2>A05: World</h2></div></a>
+<a class="card card--final" href="final.html"><img src="../assignments/06-final/exhibition-still.jpg" alt="" loading="lazy"><div class="card-body"><h2>Final</h2></div></a></section>
+<footer class="gallery-footer"><a class="download" href="deliverables/dda500-simstudent-deliverables.zip" download>Download deliverables archive</a></footer>
+</main>
+<dialog id="guide" aria-labelledby="guide-title">
+<header class="guide-header">
+<h2 id="guide-title">About this template</h2>
+<form method="dialog"><button autofocus aria-label="Close" title="Close">×</button></form>
+</header>
+<div class="guide-body">
+<p>This is a worked example for Creative Practice with AI. Codex played both the student and the AI collaborator. Use the six pages to plan how to show your own semester work.</p>
+<h3>Work with an agent</h3><p>Give the agent your template copy, assignment checklist, archive location and links to your own Miro frames. You can start with this prompt.</p>
+<blockquote>Inventory my work first. For each assignment and the final, list the evidence, a proposed public artifact, credits, and any missing or inaccessible files. Wait for my review before building. Use only my approved material. Ask me for missing reflections. Build and test one page per assignment and one for the final, then tell me what still needs my attention.</blockquote>
+<h3>Build it by hand</h3>
+<ol><li>Copy the template repository. The gallery download contains the assignment deliverables. The page builder lives separately in <code>portfolio/build.py</code>.</li>
+<li>Compare your syllabus and your own Miro review frames with your files. In private notes, list each assignment, its original file, credits, and anything missing.</li>
+<li>Replace the examples in <code>assignments/</code> with your approved work. Keep each brief in <code>BRIEF.md</code> and write your decisions and AI contributions in <code>PROCESS.md</code>. Keep a separate folder for the final.</li>
+<li>Update the titles, covers, alt text and file links in <code>portfolio/build.py</code>. From the project root, run <code>python3 portfolio/build.py</code> and open <code>portfolio/index.html</code>. Check the cards, demos and downloads on desktop and phone.</li></ol>
+<p>The builder includes the contents of each numbered folder in its ZIP. Keep private files, classmates’ work and raw archives outside those folders. Retain source credits for any Médiathèque placeholders you reuse.</p>
+</div>
+</dialog>
+</html>

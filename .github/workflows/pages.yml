@@ -1,0 +1,45 @@
+name: Check and deploy portfolio
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build and check the published files
+        run: |
+          site="$RUNNER_TEMP/portfolio-site"
+          mkdir -p "$site"
+          git archive HEAD index.html portfolio assignments | tar -x --exclude=portfolio/deliverables -C "$site"
+          python3 "$site/portfolio/build.py"
+          python3 scripts/check_portfolio.py "$site"
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/portfolio-site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
